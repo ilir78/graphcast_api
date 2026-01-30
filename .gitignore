@@ -1,0 +1,10 @@
+# On ignore les fichiers de poids du modèle (trop lourds)
+*.npz
+*.pkl
+params/
+
+# Python standard
+**/__pycache__/
+*.pyc
+.venv/
+env/
